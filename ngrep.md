@@ -14,6 +14,17 @@
 > Accept-Language: ja,en-US;q=0.9,en;q=0.8.  
 
 ## インストール方法
+`apt install -y ngrep` for Ubuntu
 `yum install -y --enablerepo=epel ngrep`
-``
+
+## 使用方法
+`ngrep port ポート番号 'HTTP(Grepしたい内容)'`
+
+## オプション
+|option|引数|説明|
+---|---|---
+|-W|normal byline single none| 表示整形方法 bylineが見易い|
+|-d|デバイス名| デバイス指定 `ip a` コマンドでデバイス名は取得できる|
+|-q|なし| デフォルトでは正規表現にマッチしないものは"#"で表示される。-qをつけると正規表現にマッチしないものは非表示になる |
+
 
